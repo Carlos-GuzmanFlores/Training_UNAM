@@ -1,0 +1,10 @@
+Name: Roles
+Id: g=168315c4ba704e70bb13e35de715eb03
+Type: RolesCategoryFolder
+Children:
+- Name: Admins
+  Id: g=b16018aefac98684ddd1d258f1a01a73
+  Type: ns=1;RoleType
+- Name: Supervision
+  Id: g=ebcfbf53ae28e0b4eea1e7ab414d9530
+  Type: ns=1;RoleType

@@ -1,0 +1,10 @@
+Name: Groups
+Id: g=33ac98afcbbcd645bc8146197074cc43
+Type: GroupsCategoryFolder
+Children:
+- Name: Administradores
+  Id: g=3ff865fc52154890d0f0d6434c547ff7
+  Type: GroupType
+- Name: Operadores
+  Id: g=bd5863b0e9a77eff39860b49e1be5e8f
+  Type: GroupType

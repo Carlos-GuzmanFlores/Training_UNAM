@@ -1,0 +1,12 @@
+Name: BD_netlogic
+Type: FolderType
+Children:
+- Name: lot
+  Type: BaseDataVariableType
+  DataType: String
+- Name: prod
+  Type: BaseDataVariableType
+  DataType: String
+- Name: quantity
+  Type: BaseDataVariableType
+  DataType: UInt32

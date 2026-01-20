@@ -1,0 +1,66 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: Color
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: LED
+  Id: g=fb305540febc0f06b4894b820536b674
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: ColorTanque
+  Type: BaseDataVariableType
+  DataType: Int32
+  Children:
+  - Name: AuditSigning Signature
+    Type: AuditInfo
+    ReferenceType: NonHierarchicalOwning
+    Children:
+    - Name: Users
+      Type: BaseObjectType
+      Children:
+      - Name: User1
+        Type: NodePointer
+        DataType: NodeId
+        Value: "/Objects/Training_UNAM/Security/Users/Carlos"
+        Children:
+        - Name: Kind
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/ObjectTypes/BaseObjectType/UserType"
+        - Name: NodeClass
+          Type: PropertyType
+          DataType: NodePointerNodeClass
+    - Name: Groups
+      Type: BaseObjectType
+    - Name: WorkflowType
+      Type: PropertyType
+      DataType: WorkflowType
+      Value: 1
+- File: DataLogger/DataLogger.yaml
+- File: Tendencias/Tendencias.yaml
+- Name: Object1
+  Type: BaseObjectType
+  Children:
+  - Name: Speed
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: Voltaje
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: Start
+    Type: BaseDataVariableType
+    DataType: Int32
+- Name: MotorType
+  Id: g=40709a9925e842dd89f5904c324ccca4
+  Supertype: BaseObjectType
+  Children:
+  - Name: Speed
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: Running
+    Type: BaseDataVariableType
+    DataType: UInt16
+- File: Variables/Variables.yaml
+- File: MotorInstances/MotorInstances.yaml
+- File: BD_netlogic/BD_netlogic.yaml

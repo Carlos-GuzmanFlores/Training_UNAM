@@ -1,0 +1,30 @@
+Name: MotorInstances
+Type: FolderType
+Children:
+- Name: Motor1
+  Type: MotorType
+  Children:
+  - Name: Speed
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: Running
+    Type: BaseDataVariableType
+    DataType: UInt16
+- Name: Motor2
+  Type: MotorType
+  Children:
+  - Name: Speed
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: Running
+    Type: BaseDataVariableType
+    DataType: UInt16
+- Name: Motor3
+  Type: MotorType
+  Children:
+  - Name: Speed
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: Running
+    Type: BaseDataVariableType
+    DataType: UInt16

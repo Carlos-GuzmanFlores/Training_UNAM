@@ -1,0 +1,53 @@
+Name: DataLogger
+Type: FolderType
+Children:
+- Name: Start_Motor
+  Type: BaseDataVariableType
+  DataType: Boolean
+  Children:
+  - Name: AuditSigning Signature
+    Type: AuditInfo
+    ReferenceType: NonHierarchicalOwning
+    Children:
+    - Name: Users
+      Type: BaseObjectType
+      Children:
+      - Name: User1
+        Type: NodePointer
+        DataType: NodeId
+        Value: "/Objects/Training_UNAM/Security/Users/User1"
+        Children:
+        - Name: Kind
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/ObjectTypes/BaseObjectType/UserType"
+        - Name: NodeClass
+          Type: PropertyType
+          DataType: NodePointerNodeClass
+    - Name: Groups
+      Type: BaseObjectType
+    - Name: WorkflowType
+      Type: PropertyType
+      DataType: WorkflowType
+      Value: 2
+- Name: SetPoint
+  Type: BaseDataVariableType
+  DataType: Float
+- Name: Speed
+  Type: BaseDataVariableType
+  DataType: Float
+  Children:
+  - Name: AuditSigning Signature
+    Type: AuditInfo
+    ReferenceType: NonHierarchicalOwning
+    Children:
+    - Name: Users
+      Type: BaseObjectType
+    - Name: Groups
+      Type: BaseObjectType
+    - Name: WorkflowType
+      Type: PropertyType
+      DataType: WorkflowType
+- Name: Muestreo
+  Type: BaseDataVariableType
+  DataType: Boolean

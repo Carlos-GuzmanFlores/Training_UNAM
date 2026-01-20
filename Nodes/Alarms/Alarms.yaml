@@ -1,0 +1,172 @@
+Name: Alarms
+Id: g=3293e7cd8de0bb06cc725e017a984470
+Type: AlarmsCategoryFolder
+Children:
+- Name: ExclusiveLevelAlarm1
+  Id: g=48c55fc56384bb116fc2e417279017b8
+  Type: ExclusiveLevelAlarmController
+  Children:
+  - Name: InputValue
+    Id: g=d99e601c7b387a319317963dccf2ba3a
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=a13610f0bf8025903ddfaea1760c58c0
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../Model/ColorTanque"
+      Children:
+      - Name: Mode
+        Id: g=85d792ded6c544b116e2ae79ee7b1857
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=2d371a153ecd2efdf7afb8281d450148
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=13;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=154
+    Direction: Forward
+  - Name: HighLimit
+    Id: g=db0ea04e54a554d4bcc05f14993edb34
+    Type: BaseDataVariableType
+    DataType: Double
+    Value: 80.0
+  - Name: LowLimit
+    Id: g=6f44c42880fc8881f263f3a01897ff8f
+    Type: BaseDataVariableType
+    DataType: Double
+    Value: 15.0
+  - Name: Message
+    Id: g=50b76788a06152a812885eafb5ff47d7
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Children:
+    - Name: HighStateMessage
+      Id: g=c38f776b285825e8ba40aaa45127616f
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"Nivel de tanque alto"}
+    - Name: LowStateMessage
+      Id: g=0a4020f6a88c89bc8fa36c3139acae8e
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"Nivel de tanque bajo "}
+- Name: NonExclusiveLevelAlarm1
+  Id: g=497a0259e51e835e561686a9c4728b11
+  Type: NonExclusiveLevelAlarmController
+  Children:
+  - Name: InputValue
+    Id: g=441220ce3b92df79a629e3f792c6f314
+    Type: BaseDataVariableType
+    DataType: Double
+    Children:
+    - Name: DynamicLink
+      Id: g=85904031d4988cfecf25637fba7e5316
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../../../Model/DataLogger/Speed"
+      Children:
+      - Name: Mode
+        Id: g=f7a27a4206e7be8a93be4b61622c9efd
+        Type: BaseVariableType
+        DataType: DynamicLinkMode
+        Value: 2
+  - Name: LastEvent
+    Id: g=d10d3c2c35cdc980e169ff5fa35d4d33
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=13;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=1717d82b0a96d5ad3f1ebd6287a2a8f4
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Children:
+    - Name: HighStateMessage
+      Id: g=f2ad03d0157a2758c05712a7d5d230d8
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"Velocidad Alta"}
+    - Name: LowStateMessage
+      Id: g=39d5a803bc26be44d9fa1eb71abba777
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"Velocidad Baja"}
+  - Name: HighLimit
+    Id: g=0382b2f3b07e813e292f02ee39897385
+    Type: BaseDataVariableType
+    DataType: Double
+    Value: 65.0
+  - Name: LowLimit
+    Id: g=4a2e0d9bd45e737813b860bd375753f5
+    Type: BaseDataVariableType
+    DataType: Double
+    Value: 10.0

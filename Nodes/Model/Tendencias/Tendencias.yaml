@@ -1,0 +1,12 @@
+Name: Tendencias
+Type: FolderType
+Children:
+- Name: Min
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Max
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Consulta
+  Type: BaseDataVariableType
+  DataType: Int32

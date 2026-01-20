@@ -1,0 +1,127 @@
+Name: Users
+Id: g=8cdfe95c558e909385d4fe7ddc9a2655
+Type: UsersCategoryFolder
+Children:
+- Name: Carlos
+  Id: g=8b10b611be1fe5b8380008dd9d9e3889
+  Type: UserType
+  Children:
+  - Name: Password
+    Id: g=d0de8b9bac030d68576eb6800beffcb1
+    Type: Password
+    DataType: Password
+    ReferenceType: HasProperty
+    AccessLevel: Read
+    Children:
+    - Name: Hash
+      Id: g=514e01b6b46726c0fdaba4321506f068
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      Value: 
+       {
+        "TypeId": {
+         "Id": 252,
+         "Namespace": 1
+        },
+        "Body": {
+         "Hash": [104,165,13,47,200,23,134,151,163,74,102,9,42,76,93,4,40,254,25,196,112,157,167,201,204,43,138,165,200,53,112,46],
+         "Salt": [227,14,19,105,127,211,196,152,158,162,147,167,182,29,241,244,123,47,101,91,132,217,119,234,33,226,106,20,83,206,24,9]
+        }
+       }
+    - Name: ChangeTimestamp
+      Id: g=c83c4bb0004e5bbf8dfd2ce79f7cb802
+      Type: PropertyType
+      DataType: UtcTime
+      AccessLevel: Read
+      Value: "2026-01-20T06:12:53.8786048"
+    - Name: History
+      Id: g=8d9b758b24471ab44d8d5bc6858900df
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":252,"Namespace":1},"Body":{"Hash":[104,165,13,47,200,23,134,151,163,74,102,9,42,76,93,4,40,254,25,196,112,157,167,201,204,43,138,165,200,53,112,46],"Salt":[227,14,19,105,127,211,196,152,158,162,147,167,182,29,241,244,123,47,101,91,132,217,119,234,33,226,106,20,83,206,24,9]}}]
+  - Name: Domain
+    Id: g=bc2a4b8aa3eb1490124db9120891ba2e
+    Type: BaseVariableType
+    DataType: String
+    ReferenceType: HasProperty
+  - Name: LocaleId
+    Id: g=8ab8885b46954fb6ffd77aaa44af69b7
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-US"
+  - Name: Language
+    Id: g=41774d444f8a02ae884094a76a9e7983
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-US"
+  - Class: Reference
+    Type: HasGroup
+    Target: g=3ff865fc52154890d0f0d6434c547ff7
+  - Class: Reference
+    Type: HasRole
+    Target: g=b16018aefac98684ddd1d258f1a01a73
+- Name: User1
+  Id: g=e399047633c07a4e7bf2fa70184948da
+  Type: UserType
+  Children:
+  - Name: Password
+    Id: g=6b2fa1448f5fab49a0b6df4fcd6cc01a
+    Type: Password
+    DataType: Password
+    ReferenceType: HasProperty
+    AccessLevel: Read
+    Children:
+    - Name: Hash
+      Id: g=54093c8a8791f811a41ac7802e95cbac
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      Value: 
+       {
+        "TypeId": {
+         "Id": 252,
+         "Namespace": 1
+        },
+        "Body": {
+         "Hash": [193,75,144,238,5,190,12,165,227,95,95,180,76,36,48,147,245,118,27,169,183,239,60,194,222,223,107,168,18,186,111,27],
+         "Salt": [9,56,81,4,163,225,250,168,136,5,222,53,191,204,174,171,15,94,226,111,203,232,129,167,185,50,138,71,149,118,244,155]
+        }
+       }
+    - Name: ChangeTimestamp
+      Id: g=01ac82c3e721d720708060f800afba76
+      Type: PropertyType
+      DataType: UtcTime
+      AccessLevel: Read
+      Value: "2026-01-20T06:12:59.2530918"
+    - Name: History
+      Id: g=c49e038d3e3d7d9ae4c960a4d8baffe2
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":252,"Namespace":1},"Body":{"Hash":[193,75,144,238,5,190,12,165,227,95,95,180,76,36,48,147,245,118,27,169,183,239,60,194,222,223,107,168,18,186,111,27],"Salt":[9,56,81,4,163,225,250,168,136,5,222,53,191,204,174,171,15,94,226,111,203,232,129,167,185,50,138,71,149,118,244,155]}}]
+  - Name: LocaleId
+    Id: g=60e04f81a93bf2d7b774890a9f45c6bc
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-US"
+  - Name: Language
+    Id: g=e373e7de4b0bc3966fcea7f720611563
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+    Value: "en-US"
+  - Class: Reference
+    Type: HasGroup
+    Target: g=3ff865fc52154890d0f0d6434c547ff7
+  - Class: Reference
+    Type: HasRole
+    Target: g=ebcfbf53ae28e0b4eea1e7ab414d9530
